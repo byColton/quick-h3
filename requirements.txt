@@ -1,0 +1,6 @@
+streamlit==1.38.0
+pandas>=2.2
+folium>=0.17
+streamlit-folium>=0.21
+h3==3.7.7
+openpyxl>=3.1
